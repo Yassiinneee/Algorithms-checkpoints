@@ -1,0 +1,11 @@
+Algorithm insertsort
+
+1. Start with an array of numbers.
+2. For i from 1 to the length of the array - 1:
+   a. Let current = array[i]
+   b. Let j = i - 1
+   c. While j >= 0 and array[j] > current:
+      i. array[j + 1] = array[j]
+      ii. j = j - 1
+   d. array[j + 1] = current
+3. The array is now sorted.

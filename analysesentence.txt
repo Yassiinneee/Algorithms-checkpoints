@@ -1,0 +1,16 @@
+Algorithm anasentence
+
+1. Initialize three counters:
+   - length = 0
+   - wordCount = 0
+   - vowelCount = 0
+2. Define vowels as the set {'a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'}
+3. Read the sentence character by character until the end (marked by '.'):
+   a. For each character:
+      i. Increment length by 1
+      ii. If the character is a vowel:
+          Increment vowelCount by 1
+      iii. If the character is a space or '.':
+           If the previous character is not a space:
+               Increment wordCount by 1
+4. Output the values of length, wordCount, and vowelCount
